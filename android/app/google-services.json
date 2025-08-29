@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1058454258232",
+    "project_id": "rent-flutter-app",
+    "storage_bucket": "rent-flutter-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1058454258232:android:44c1bda9c16308dfcadccd",
+        "android_client_info": {
+          "package_name": "com.example.rent_app_flutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDSX7GGizzLgbLDr1ddFsOSsfqqVSBoY48"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
